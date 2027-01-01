@@ -49,4 +49,4 @@ The code for these three is a smaller version that shows the main ideas. The res
 ## See more
 
 - [My ePortfolio, with my 12 course projects](https://www.mygreatlearning.com/eportfolio/himanshu-shirish-patil)
-- [My LinkedIn profile](https://www.linkedin.com/in/himanshu-shirish-patil-aa374636b)
+- [My LinkedIn profile](https://www.linkedin.com/in/himanshu-shirish-patil)
